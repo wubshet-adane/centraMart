@@ -24,7 +24,7 @@ $db = new Database();
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center py-4">
                 <div class="flex items-center">
-                    <img src="assets/images/centra mart.png" alt="">
+                    <img src="assets/images/centra mart.png" alt="" width="80px">
                     <h1 class="text-xl font-semibold">Stock Management System</h1>
                 </div>
                 <div class="flex items-center space-x-4">
